@@ -19,6 +19,9 @@ Disallow: /feedback
 Disallow: /complaint
 Disallow: /results
 Disallow: /offline
+Disallow: /pnr/
+Disallow: /onboarding/
+Disallow: /forgot-password
 
 Sitemap: https://www.trayago.in/sitemap.xml
 

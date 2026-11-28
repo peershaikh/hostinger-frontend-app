@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/live/layout,_N_T_/live/[trainNo]/layout,_N_T_/live/[trainNo]/page,_N_T_/live/12952"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/live/$d$trainNo/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/31cb0d69c907eacab5a6b12da8ee8c3a931c61f9d752bf6af13255cbad596a71/$/live/12952",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/live/[trainNo]/page"
+    },
+    "isFallback": false
+  }
+}
