@@ -4,7 +4,7 @@
     "env": {
       "_sentryRewriteFramesDistDir": ".next",
       "_sentryRewriteFramesAssetPrefixPath": "",
-      "_sentryRelease": "ae7870af6596e8d24ca6d6cfde2f97736c13631f",
+      "_sentryRelease": "9367c35b65103ea0560e8571f266a59e5ce31da0",
       "_sentryHasPagesRouter": "false"
     },
     "typescript": {
@@ -116,7 +116,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-fe-build\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-fe-clean\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -350,7 +350,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-fe-build\\"
+      "root": "D:\\Data Tarine\\trine-fe-clean\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -376,7 +376,7 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-fe-build",
+    "repoRoot": "D:\\Data Tarine\\trine-fe-clean",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false,
     "_originalRewrites": {
@@ -417,7 +417,7 @@
       }
     ]
   },
-  "appDir": "D:\\Data Tarine\\trine-fe-build\\web",
+  "appDir": "D:\\Data Tarine\\trine-fe-clean\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",
