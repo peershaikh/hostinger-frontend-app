@@ -117,10 +117,46 @@
       "static/chunks/5745.f307ba4c001de033.js"
     ]
   },
+  "components\\AppUrlListener.tsx -> @capacitor/app": {
+    "id": 25333,
+    "files": [
+      "static/chunks/5333.c6a5bd60112b7371.js"
+    ]
+  },
   "components\\AppUrlListener.tsx -> @capacitor/splash-screen": {
     "id": 370,
     "files": [
       "static/chunks/370.861c598d53a8071c.js"
+    ]
+  },
+  "components\\GlobalOverlaysClient.tsx -> ./AppUrlListener": {
+    "id": 11858,
+    "files": [
+      "static/chunks/1858.bb4027b0ae8804c1.js"
+    ]
+  },
+  "components\\GlobalOverlaysClient.tsx -> ./IndependenceCampaignModal": {
+    "id": 98553,
+    "files": [
+      "static/chunks/8553.e07b6ee43c3dc697.js"
+    ]
+  },
+  "components\\GlobalOverlaysClient.tsx -> ./InstallPrompt": {
+    "id": 62882,
+    "files": [
+      "static/chunks/2882.afa64554b58f990f.js"
+    ]
+  },
+  "components\\GlobalOverlaysClient.tsx -> ./OnboardingOverlay": {
+    "id": 70295,
+    "files": [
+      "static/chunks/295.cfbb58e6c810c423.js"
+    ]
+  },
+  "components\\GlobalOverlaysClient.tsx -> ./PlayStoreReviewPrompt": {
+    "id": 34061,
+    "files": [
+      "static/chunks/4061.5fb191fc8192c825.js"
     ]
   },
   "components\\PNRStatusCard.tsx -> @/lib/api": {
@@ -135,6 +171,25 @@
     "id": 52729,
     "files": [
       "static/chunks/2729.d0a6fa3a1a23c265.js"
+    ]
+  },
+  "hooks\\useFcmToken.ts -> ../lib/firebase": {
+    "id": 89674,
+    "files": [
+      "static/chunks/9505-6a9e08a71b47a3a4.js",
+      "static/chunks/9674.b0187d61434e1268.js"
+    ]
+  },
+  "hooks\\useFcmToken.ts -> firebase/messaging": {
+    "id": 99505,
+    "files": [
+      "static/chunks/9505-6a9e08a71b47a3a4.js"
+    ]
+  },
+  "lib\\analytics.tsx -> posthog-js": {
+    "id": 32535,
+    "files": [
+      "static/chunks/9da6db1e.87280836690c9aca.js"
     ]
   },
   "lib\\translations.ts -> ../locales/bn/common.json": {
