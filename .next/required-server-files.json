@@ -4,7 +4,7 @@
     "env": {
       "_sentryRewriteFramesDistDir": ".next",
       "_sentryRewriteFramesAssetPrefixPath": "",
-      "_sentryRelease": "408402c6579ce7eff7eafe5fe0f97c67d3716879",
+      "_sentryRelease": "7750479c92e1b3a457b16e756af99a5691ebbb08",
       "_sentryHasPagesRouter": "false"
     },
     "typescript": {
@@ -117,7 +117,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-phase22o-build\\",
+    "outputFileTracingRoot": "C:\\Users\\AAAG0\\AppData\\Local\\Temp\\trayago-36d23-src-8b6b924c\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -351,7 +351,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-phase22o-build\\"
+      "root": "C:\\Users\\AAAG0\\AppData\\Local\\Temp\\trayago-36d23-src-8b6b924c\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -377,7 +377,7 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-phase22o-build",
+    "repoRoot": "C:\\Users\\AAAG0\\AppData\\Local\\Temp\\trayago-36d23-src-8b6b924c",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false,
     "_originalRewrites": {
@@ -428,7 +428,7 @@
       }
     ]
   },
-  "appDir": "D:\\Data Tarine\\trine-phase22o-build\\web",
+  "appDir": "C:\\Users\\AAAG0\\AppData\\Local\\Temp\\trayago-36d23-src-8b6b924c\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",
