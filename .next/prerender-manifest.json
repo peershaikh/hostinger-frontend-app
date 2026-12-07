@@ -367,9 +367,8 @@
       ]
     },
     "/ads.txt": {
-      "initialStatus": 404,
       "initialHeaders": {
-        "cache-control": "public, max-age=3600",
+        "cache-control": "public, max-age=86400, s-maxage=86400",
         "content-type": "text/plain; charset=utf-8",
         "x-next-cache-tags": "_N_T_/layout,_N_T_/ads.txt/layout,_N_T_/ads.txt/route,_N_T_/ads.txt"
       },
@@ -1515,8 +1514,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "14cb6c338cad449aa0bf01dd50d014a5",
-    "previewModeSigningKey": "c48689c878ad804bf1551b6a5f976b7f42aa0ceb0f25eb578dcbca72b1b7404a",
-    "previewModeEncryptionKey": "c43dc9422f2b81c8820b888d7670167364100970c73eb4fa6c59c7602baf149e"
+    "previewModeId": "59d86a55ca233d2039b73f1323fd11b8",
+    "previewModeSigningKey": "250831b718cddd4aaf84f21d63f7153a708ac5c323dd7c04fe25f8242090bdda",
+    "previewModeEncryptionKey": "cec9eec3e1c78ada1883556411abe1ad4f500f99e0216bae375c3bd26fe84594"
   }
 }
