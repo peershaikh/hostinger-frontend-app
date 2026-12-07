@@ -4,7 +4,7 @@
     "env": {
       "_sentryRewriteFramesDistDir": ".next",
       "_sentryRewriteFramesAssetPrefixPath": "",
-      "_sentryRelease": "533326379070559c626bb9d4bcc057b8f98f33fd",
+      "_sentryRelease": "338abf0bff825d9247e81e1767d87a071f2cad7a",
       "_sentryHasPagesRouter": "false"
     },
     "typescript": {
@@ -117,7 +117,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-phase40-pan-india-split-fix\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-phase43-frontend-fixes\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -351,7 +351,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-phase40-pan-india-split-fix\\"
+      "root": "D:\\Data Tarine\\trine-phase43-frontend-fixes\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -377,7 +377,7 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-phase40-pan-india-split-fix",
+    "repoRoot": "D:\\Data Tarine\\trine-phase43-frontend-fixes",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false,
     "_originalRewrites": {
@@ -428,7 +428,7 @@
       }
     ]
   },
-  "appDir": "D:\\Data Tarine\\trine-phase40-pan-india-split-fix\\web",
+  "appDir": "D:\\Data Tarine\\trine-phase43-frontend-fixes\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",
