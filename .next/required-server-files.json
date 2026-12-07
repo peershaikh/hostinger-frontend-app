@@ -4,7 +4,7 @@
     "env": {
       "_sentryRewriteFramesDistDir": ".next",
       "_sentryRewriteFramesAssetPrefixPath": "",
-      "_sentryRelease": "84fca1d76b2bcd1a21d7af4e6b1452715a8ff1ba",
+      "_sentryRelease": "6b4bf2aba1966f218f4a8762f0c1bda5a9a8f29d",
       "_sentryHasPagesRouter": "false"
     },
     "typescript": {
@@ -117,7 +117,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-phase44-banner-ui\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-release-46c\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -351,7 +351,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-phase44-banner-ui\\"
+      "root": "D:\\Data Tarine\\trine-release-46c\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -377,7 +377,7 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-phase44-banner-ui",
+    "repoRoot": "D:\\Data Tarine\\trine-release-46c",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false,
     "_originalRewrites": {
@@ -428,7 +428,7 @@
       }
     ]
   },
-  "appDir": "D:\\Data Tarine\\trine-phase44-banner-ui\\web",
+  "appDir": "D:\\Data Tarine\\trine-release-46c\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",
