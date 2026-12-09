@@ -1,0 +1,83 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
+  "name": "trayago-mcp",
+  "version": "1.0.0",
+  "description": "Public read-only Model Context Protocol server for Trayago (trayago.in) — Indian Railways split-journey discovery, daily cancellation and special-train bulletins, and railway news.",
+  "protocolVersion": "2025-03-26",
+  "serverInfo": {
+    "name": "trayago-mcp",
+    "version": "1.0.0"
+  },
+  "endpoint": "https://www.trayago.in/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.trayago.in/mcp"
+  },
+  "authentication": {
+    "type": "none"
+  },
+  "documentationUrl": "https://www.trayago.in/llms.txt",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {},
+    "prompts": {}
+  },
+  "tools": [
+    {
+      "name": "get_latest_railway_news",
+      "description": "Fetch the latest published Indian Railways news articles and operational bulletins from Trayago.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10,
+            "default": 5,
+            "description": "Number of published articles to return (1-10)."
+          }
+        }
+      }
+    },
+    {
+      "name": "get_cancelled_trains_today",
+      "description": "Fetch today's pan-India cancelled and partially cancelled Indian Railways train counts and summary.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "get_special_trains_today",
+      "description": "Fetch today's verified special and newly introduced Indian Railways train services.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "build_trayago_search_url",
+      "description": "Build a direct Trayago search URL for Indian Railways direct trains and AI split journeys between two station codes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Origin Indian Railways station code (e.g., MMCT, NDLS, CSMT)."
+          },
+          "destination": {
+            "type": "string",
+            "description": "Destination Indian Railways station code (e.g., NDLS, BRC, HWH)."
+          },
+          "date": {
+            "type": "string",
+            "description": "Optional journey date in YYYY-MM-DD format."
+          }
+        },
+        "required": ["source", "destination"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Trayago
+
+> Intelligent Pan-India Indian Railways travel planner offering AI split-journey seat discovery, live train running status, PNR confirmation prediction, and daily official railway cancellation and special train bulletins.
+
+Trayago (`https://www.trayago.in`) helps Indian Railways passengers find confirmed seat alternatives across multi-train and same-train split routes when direct tickets are waitlisted, check live train running status and station delays, track PNR confirmation probability, and read daily verified cancellation and special-train advisories. All ticket bookings are completed directly on official IRCTC channels.
+
+## Core Pages
+
+- [Train Search & Split Journey Planner](https://www.trayago.in/): Search Pan-India direct trains and AI-discovered split-journey connections between any two Indian Railways stations.
+- [Split Journey Intelligence](https://www.trayago.in/split-journey): Explore how split journeys unlock confirmed seats across intermediate railway junctions when direct quotas are waitlisted.
+- [Live Train Running Status](https://www.trayago.in/live): Track live train location, real-time station delays, platform updates, and scheduled timetables across Indian Railways.
+- [PNR Status & Confirmation Prediction](https://www.trayago.in/pnr): Check 10-digit IRCTC PNR status with charting status and confirmation probability insights.
+- [Railway News & Travel Guides](https://www.trayago.in/news): Daily Indian Railways cancelled/diverted train bulletins, special festival train announcements, and train travel guides.
+- [Pricing & Plans](https://www.trayago.in/pricing): Free core train search, live status, and PNR tracking with optional premium AI split-journey plans.
+
+## Company & Policies
+
+- [About Trayago](https://www.trayago.in/about): Mission, platform capabilities, and Indian Railways passenger-first design.
+- [Contact Support](https://www.trayago.in/contact): Reach Trayago support at support@trayago.in.
+- [Privacy Policy](https://www.trayago.in/privacy): How Trayago protects passenger privacy and data.
+- [Terms of Service](https://www.trayago.in/terms): Platform terms and official IRCTC booking disclaimer.
+
+## Machine-Readable Endpoints
+
+- [XML Sitemap](https://www.trayago.in/sitemap.xml): Complete canonical index of public Trayago pages and published railway news articles.
+- [Railway News RSS Feed](https://www.trayago.in/news/feed.xml): Syndicated feed of published Indian Railways news and bulletins.
+- [MCP Server Card](https://www.trayago.in/.well-known/mcp/server-card.json): SEP-1649 Model Context Protocol server metadata and public read-only tool capabilities.
+- [MCP Read-Only Endpoint](https://www.trayago.in/mcp): Streamable HTTP JSON-RPC 2.0 endpoint exposing public read-only railway news, cancellation bulletins, special trains, and route URL builders.
+- [Homepage Markdown Alternate](https://www.trayago.in/): Request `https://www.trayago.in/` with `Accept: text/markdown` for a token-efficient Markdown representation.
