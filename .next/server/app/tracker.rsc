@@ -4,28 +4,28 @@
 5:"static/chunks/9457-4c42fb029e834828.js"
 6:"static/chunks/7805-401674f1229f0967.js"
 7:"static/chunks/7432-362bb854d486c0b8.js"
-8:"static/chunks/8887-621c890ec87eb9d7.js"
+8:"static/chunks/8352-a64fd13737d72879.js"
 9:"static/chunks/1078-b618842231c50607.js"
-a:"static/chunks/app/layout-baa190a505fef7c5.js"
+a:"static/chunks/app/layout-21b1b81369672f79.js"
 b:"GlobalErrorBoundary"
-c:I[41917,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$b"]
+c:I[41917,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$b"]
 d:"LanguageProvider"
-e:I[89753,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$d"]
-f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"ToastProvider"]
-10:I[89153,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"PHProvider"]
-11:I[63396,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-12:I[3069,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-13:I[35282,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+e:I[89753,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$d"]
+f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"ToastProvider"]
+10:I[89153,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"PHProvider"]
+11:I[63396,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+12:I[3069,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+13:I[35282,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 14:"SessionBootstrap"
-15:I[72180,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$14"]
+15:I[72180,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$14"]
 16:"AxiosInterceptor"
-17:I[2105,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$16"]
-18:I[72335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-19:I[39861,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-1a:I[66712,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+17:I[2105,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$16"]
+18:I[72335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+19:I[39861,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+1a:I[66712,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 26:I[27123,[],"default",1]
 :HL["/_next/static/css/62f340be86e3a7d1.css","style"]
-:HL["/_next/static/css/0a095656e88de16a.css","style"]
+:HL["/_next/static/css/966e558bd61c274a.css","style"]
 2:T5a3,
               (function() {
                 try {
@@ -58,19 +58,19 @@ f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$
             22:X
 23:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L24","p":false,"v":null}}]]
 20:[["children",{"s":"tracker","h":512,"d":{"r":"$L21","p":false,"v":"$22"},"c":"$Q23"}]]
-0:{"P":null,"c":["","tracker"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62f340be86e3a7d1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/0a095656e88de16a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"id":"pwa-install-capture","dangerouslySetInnerHTML":{"__html":"\n              window.addEventListener('beforeinstallprompt', (e) => {\n                e.preventDefault();\n                window.deferredPrompt = e;\n              });\n            "}}],null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"description\":\"Intelligent Pan-India travel planner with AI-powered split journeys, confirmation predictions, and GPS live train tracking.\",\"applicationCategory\":\"TravelApplication\",\"operatingSystem\":\"All\",\"browserRequirements\":\"Requires HTML5, CSS3, and JavaScript.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"email\":\"support@trayago.in\"},\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"INR\",\"description\":\"Free core tracking features, with premium AI-powered route planning subscriptions available.\",\"category\":\"Free\"}}"}}]]}],["$","body",null,{"suppressHydrationWarning":true,"className":"__variable_1e4310 __variable_3d0cc1 __variable_ed204c __variable_1a8e69 __variable_9381b1 __variable_d9e252 __variable_e50391 __variable_2e653a __variable_1a8212 __variable_7922d1 __variable_8c8247 antialiased bg-app text-main min-h-screen min-h-dvh flex flex-col pt-[env(safe-area-inset-top)]","children":["$","$Lc",null,{"children":["$","$Le",null,{"children":["$","$Lf",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","main",null,{"className":"flex-1 w-full max-w-full min-w-0 overflow-x-hidden pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:pb-0","children":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q20"},"h":{"r":"$L25","p":false,"v":null}},"m":"$undefined","G":["$26",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cSMsiDrPPISzT3PHUbuQv"}
+0:{"P":null,"c":["","tracker"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62f340be86e3a7d1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/966e558bd61c274a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"id":"pwa-install-capture","dangerouslySetInnerHTML":{"__html":"\n              window.addEventListener('beforeinstallprompt', (e) => {\n                e.preventDefault();\n                window.deferredPrompt = e;\n              });\n            "}}],null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"description\":\"Intelligent Pan-India travel planner with AI-powered split journeys, confirmation predictions, and GPS live train tracking.\",\"applicationCategory\":\"TravelApplication\",\"operatingSystem\":\"All\",\"browserRequirements\":\"Requires HTML5, CSS3, and JavaScript.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"email\":\"support@trayago.in\"},\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"INR\",\"description\":\"Free core tracking features, with premium AI-powered route planning subscriptions available.\",\"category\":\"Free\"}}"}}]]}],["$","body",null,{"suppressHydrationWarning":true,"className":"__variable_1e4310 __variable_3d0cc1 __variable_ed204c __variable_1a8e69 __variable_9381b1 __variable_d9e252 __variable_e50391 __variable_2e653a __variable_1a8212 __variable_7922d1 __variable_8c8247 antialiased bg-app text-main min-h-screen min-h-dvh flex flex-col pt-[env(safe-area-inset-top)]","children":["$","$Lc",null,{"children":["$","$Le",null,{"children":["$","$Lf",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","main",null,{"className":"flex-1 w-full max-w-full min-w-0 overflow-x-hidden pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:pb-0","children":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q20"},"h":{"r":"$L25","p":false,"v":null}},"m":"$undefined","G":["$26",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"RUcYwGlJi_tNeZJqLAm1n"}
 27:I[57121,[],""]
 28:"static/chunks/app/error-ee7519892fa98a54.js"
 29:I[17267,["4197","$3","8039","$28"],"default"]
 2a:I[74581,[],""]
-2b:I[27570,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+2b:I[27570,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 2c:"static/chunks/2986-5a81a8c385537d82.js"
-2d:"static/chunks/3493-809e4073d45d94b6.js"
-2e:"static/chunks/app/tracker/page-cc13903694aa2e75.js"
-2f:I[98500,["4197","$3","7922","$4","7805","$6","2986","$2c","3493","$2d","1177","$2e"],""]
-32:I[72539,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-33:I[87335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-34:I[82189,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+2d:"static/chunks/2677-71903609d44235ba.js"
+2e:"static/chunks/app/tracker/page-93e076b04911633d.js"
+2f:I[98500,["4197","$3","7922","$4","7805","$6","2986","$2c","2677","$2d","1177","$2e"],""]
+32:I[72539,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+33:I[87335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+34:I[82189,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 39:"ViewportBoundary"
 3a:I[90484,[],"$39"]
 3c:"MetadataBoundary"
@@ -84,7 +84,7 @@ f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$
 21:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L2a",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 35:T956,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a train tracker?","acceptedAnswer":{"@type":"Answer","text":"A train tracker follows a train's progress along its route on a given day. You enter the train number and it shows where the train has been reported, which station is next, how it is running against the timetable, and the station-by-station journey ahead."}},{"@type":"Question","name":"How does Trayago's train tracker work?","acceptedAnswer":{"@type":"Answer","text":"Enter a train number and select Track Live. Trayago loads the current running information for that train and shows a journey timeline with station timings and delay information. Recently tracked train numbers are saved in your browser so you can return to them quickly."}},{"@type":"Question","name":"What is a train destination wake-up alarm?","acceptedAnswer":{"@type":"Answer","text":"It is an alert tied to the last station on your train's journey timeline. Once enabled for a tracked train, Trayago monitors the journey's progress and alerts you as the train approaches your destination, so you have time to gather your luggage and prepare to get off."}},{"@type":"Question","name":"Can Trayago alert me before I reach my destination?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enable the destination wake-up alarm after tracking your train. The alert is designed to reach you as the train nears the destination station rather than at the moment of arrival. Keep the tab open for the alarm to remain active."}},{"@type":"Question","name":"Does Trayago guarantee exact arrival times?","acceptedAnswer":{"@type":"Answer","text":"No. Timings shown are based on the scheduled timetable and the latest reported running information, and a train's delay can change while it is en route. Treat arrival estimates and alarm timing as guidance, and confirm platform numbers with official station announcements."}},{"@type":"Question","name":"How is the train tracker different from live train running status?","acceptedAnswer":{"@type":"Answer","text":"The tracker is built around following a journey you are on, with the destination wake-up alarm and quick access to recently tracked trains. Live train running status focuses on checking a train's current status in detail, including a map view, date selection, and auto-refreshing station information."}}]}24:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.trayago.in\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Train Tracker\",\"item\":\"https://www.trayago.in/tracker\"}]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Train Tracker & Destination Wake-Up Alarm\",\"description\":\"Track a train journey by train number and set a destination wake-up alarm to avoid missing your stop.\",\"url\":\"https://www.trayago.in/tracker\",\"inLanguage\":\"en-IN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$35"}}],"$L36","$L37"],null,"$L38"]}]
 25:["$","$1","h",{"children":[null,["$","$L3a",null,{"children":"$L3b"}],["$","$L3d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3e",null,{"name":"Next.Metadata","children":"$L3f"}]}],null]}],null]}]
-40:I[49497,["4197","$3","7922","$4","7805","$6","2986","$2c","3493","$2d","1177","$2e"],"default"]
+40:I[49497,["4197","$3","7922","$4","7805","$6","2986","$2c","2677","$2d","1177","$2e"],"default"]
 47:I[90484,[],"OutletBoundary"]
 22:C
 30:["$","$L2f",null,{"href":"/ai-waitlist-rescue","className":"group w-full flex flex-col gap-0.5 bg-input/50 hover:bg-input border border-subtle hover:border-strong/40 rounded-2xl px-4 py-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary","children":[["$","span",null,{"className":"text-sm font-bold text-main group-hover:text-primary transition-colors","children":"AI Waitlist Rescue"}],["$","span",null,{"className":"text-xs text-muted","children":"Alternatives when your ticket is waitlisted"}]]}]

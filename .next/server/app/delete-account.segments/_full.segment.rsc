@@ -4,28 +4,28 @@
 5:"static/chunks/9457-4c42fb029e834828.js"
 6:"static/chunks/7805-401674f1229f0967.js"
 7:"static/chunks/7432-362bb854d486c0b8.js"
-8:"static/chunks/8887-621c890ec87eb9d7.js"
+8:"static/chunks/8352-a64fd13737d72879.js"
 9:"static/chunks/1078-b618842231c50607.js"
-a:"static/chunks/app/layout-baa190a505fef7c5.js"
+a:"static/chunks/app/layout-21b1b81369672f79.js"
 b:"GlobalErrorBoundary"
-c:I[41917,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$b"]
+c:I[41917,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$b"]
 d:"LanguageProvider"
-e:I[89753,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$d"]
-f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"ToastProvider"]
-10:I[89153,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"PHProvider"]
-11:I[63396,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-12:I[3069,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-13:I[35282,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+e:I[89753,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$d"]
+f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"ToastProvider"]
+10:I[89153,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"PHProvider"]
+11:I[63396,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+12:I[3069,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+13:I[35282,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 14:"SessionBootstrap"
-15:I[72180,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$14"]
+15:I[72180,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$14"]
 16:"AxiosInterceptor"
-17:I[2105,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"$16"]
-18:I[72335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-19:I[39861,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-1a:I[66712,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+17:I[2105,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"$16"]
+18:I[72335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+19:I[39861,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+1a:I[66712,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 26:I[27123,[],"default",1]
 :HL["/_next/static/css/62f340be86e3a7d1.css","style"]
-:HL["/_next/static/css/0a095656e88de16a.css","style"]
+:HL["/_next/static/css/966e558bd61c274a.css","style"]
 2:T5a3,
               (function() {
                 try {
@@ -58,7 +58,7 @@ f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$
             22:X
 23:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L24","p":false,"v":null}}]]
 20:[["children",{"s":"delete-account","h":512,"d":{"r":"$L21","p":false,"v":"$22"},"c":"$Q23"}]]
-0:{"P":null,"c":["","delete-account"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62f340be86e3a7d1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/0a095656e88de16a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"id":"pwa-install-capture","dangerouslySetInnerHTML":{"__html":"\n              window.addEventListener('beforeinstallprompt', (e) => {\n                e.preventDefault();\n                window.deferredPrompt = e;\n              });\n            "}}],null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"description\":\"Intelligent Pan-India travel planner with AI-powered split journeys, confirmation predictions, and GPS live train tracking.\",\"applicationCategory\":\"TravelApplication\",\"operatingSystem\":\"All\",\"browserRequirements\":\"Requires HTML5, CSS3, and JavaScript.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"email\":\"support@trayago.in\"},\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"INR\",\"description\":\"Free core tracking features, with premium AI-powered route planning subscriptions available.\",\"category\":\"Free\"}}"}}]]}],["$","body",null,{"suppressHydrationWarning":true,"className":"__variable_1e4310 __variable_3d0cc1 __variable_ed204c __variable_1a8e69 __variable_9381b1 __variable_d9e252 __variable_e50391 __variable_2e653a __variable_1a8212 __variable_7922d1 __variable_8c8247 antialiased bg-app text-main min-h-screen min-h-dvh flex flex-col pt-[env(safe-area-inset-top)]","children":["$","$Lc",null,{"children":["$","$Le",null,{"children":["$","$Lf",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","main",null,{"className":"flex-1 w-full max-w-full min-w-0 overflow-x-hidden pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:pb-0","children":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q20"},"h":{"r":"$L25","p":false,"v":null}},"m":"$undefined","G":["$26",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cSMsiDrPPISzT3PHUbuQv"}
+0:{"P":null,"c":["","delete-account"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62f340be86e3a7d1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/966e558bd61c274a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"id":"pwa-install-capture","dangerouslySetInnerHTML":{"__html":"\n              window.addEventListener('beforeinstallprompt', (e) => {\n                e.preventDefault();\n                window.deferredPrompt = e;\n              });\n            "}}],null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"description\":\"Intelligent Pan-India travel planner with AI-powered split journeys, confirmation predictions, and GPS live train tracking.\",\"applicationCategory\":\"TravelApplication\",\"operatingSystem\":\"All\",\"browserRequirements\":\"Requires HTML5, CSS3, and JavaScript.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"email\":\"support@trayago.in\"},\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"INR\",\"description\":\"Free core tracking features, with premium AI-powered route planning subscriptions available.\",\"category\":\"Free\"}}"}}]]}],["$","body",null,{"suppressHydrationWarning":true,"className":"__variable_1e4310 __variable_3d0cc1 __variable_ed204c __variable_1a8e69 __variable_9381b1 __variable_d9e252 __variable_e50391 __variable_2e653a __variable_1a8212 __variable_7922d1 __variable_8c8247 antialiased bg-app text-main min-h-screen min-h-dvh flex flex-col pt-[env(safe-area-inset-top)]","children":["$","$Lc",null,{"children":["$","$Le",null,{"children":["$","$Lf",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","main",null,{"className":"flex-1 w-full max-w-full min-w-0 overflow-x-hidden pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:pb-0","children":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q20"},"h":{"r":"$L25","p":false,"v":null}},"m":"$undefined","G":["$26",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"RUcYwGlJi_tNeZJqLAm1n"}
 27:I[57121,[],""]
 28:"static/chunks/app/error-ee7519892fa98a54.js"
 29:I[17267,["4197","$3","8039","$28"],"default"]
@@ -66,9 +66,9 @@ f:I[41869,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$
 2b:"static/chunks/app/delete-account/page-ad346baf05fcef68.js"
 2c:I[27570,["4197","$3","2085","$2b"],"default"]
 2d:I[98500,["4197","$3","2085","$2b"],""]
-30:I[72539,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-31:I[87335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
-32:I[82189,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8887","$8","1078","$9","7177","$a"],"default"]
+30:I[72539,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+31:I[87335,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
+32:I[82189,["4197","$3","7922","$4","9457","$5","7805","$6","7432","$7","8352","$8","1078","$9","7177","$a"],"default"]
 3b:"ViewportBoundary"
 3c:I[90484,[],"$3b"]
 3e:"MetadataBoundary"
