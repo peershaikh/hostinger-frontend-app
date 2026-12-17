@@ -5,7 +5,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 116789,
+      "htmlSize": 116933,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -487,7 +487,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74598,
+      "htmlSize": 74595,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -799,7 +799,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74346,
+      "htmlSize": 74501,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -828,7 +828,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74367,
+      "htmlSize": 74522,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -857,7 +857,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74270,
+      "htmlSize": 74425,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -886,7 +886,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74346,
+      "htmlSize": 74501,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -915,7 +915,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74325,
+      "htmlSize": 74480,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -944,7 +944,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74325,
+      "htmlSize": 74480,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1085,7 +1085,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 95627,
+      "htmlSize": 95623,
       "experimentalBypassFor": [
         {
           "type": "header",

@@ -32,9 +32,9 @@
     "files": []
   },
   "app\\HomeClient.tsx -> @/components/search/StationTimetableModal": {
-    "id": 59731,
+    "id": 4120,
     "files": [
-      "static/chunks/9731.9c0f84f17d547b11.js"
+      "static/chunks/4120.afbc776a5a7a0ea1.js"
     ]
   },
   "app\\HomeClient.tsx -> @/components/search/VoiceSearchModal": {
