@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/_index",
     "/cookies/__PAGE__"
   ],

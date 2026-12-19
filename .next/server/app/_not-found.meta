@@ -7,7 +7,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/_index",
     "/_not-found/__PAGE__"
   ],
