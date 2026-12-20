@@ -515,7 +515,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 78876,
+      "htmlSize": 79363,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -771,7 +771,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 103036,
+      "htmlSize": 103034,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1085,7 +1085,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 99589,
+      "htmlSize": 99748,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1113,7 +1113,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 99499,
+      "htmlSize": 90653,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1141,7 +1141,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 102684,
+      "htmlSize": 104570,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1156,6 +1156,34 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/privacy",
       "dataRoute": "/privacy.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/privacy-policy": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 23350,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/privacy-policy",
+      "dataRoute": "/privacy-policy.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1225,7 +1253,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 83569,
+      "htmlSize": 85518,
       "experimentalBypassFor": [
         {
           "type": "header",
