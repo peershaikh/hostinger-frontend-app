@@ -228,6 +228,14 @@
       "namedRegex": "^/pnr/(?<nxtPpnr>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/routes/[slug]",
+      "regex": "^/routes/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/routes/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
       "page": "/tracker/[trainNo]",
       "regex": "^/tracker/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -512,6 +520,12 @@
       "regex": "^/results(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/results(?:/)?$"
+    },
+    {
+      "page": "/routes",
+      "regex": "^/routes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/routes(?:/)?$"
     },
     {
       "page": "/signup",

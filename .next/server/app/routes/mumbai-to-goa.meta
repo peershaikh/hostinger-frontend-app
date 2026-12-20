@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/routes/layout,_N_T_/routes/[slug]/layout,_N_T_/routes/[slug]/page,_N_T_/routes/mumbai-to-goa"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_index",
+    "/routes/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/fe2deea243fde9470033a4ab1b491f1cebce141e466e38be6bfb3f5a0965c8a1/$/routes/mumbai-to-goa",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/routes/[slug]/page"
+    },
+    "isFallback": false
+  }
+}
