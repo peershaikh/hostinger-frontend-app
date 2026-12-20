@@ -334,6 +334,12 @@
       "namedRegex": "^/api/indexnow(?:/)?$"
     },
     {
+      "page": "/api/news-cover",
+      "regex": "^/api/news\\-cover(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/news\\-cover(?:/)?$"
+    },
+    {
       "page": "/api/tts",
       "regex": "^/api/tts(?:/)?$",
       "routeKeys": {},

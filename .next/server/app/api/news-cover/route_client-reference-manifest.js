@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/news-cover/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"D:\\Data Tarine\\trine-sec01-frontend\\web\\src\\app\\api\\news-cover\\route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};
