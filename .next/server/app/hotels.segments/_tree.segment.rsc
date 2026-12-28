@@ -2,4 +2,4 @@
 :HL["/_next/static/css/bd9368e546cace55.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"hotels","h":64,"c":"$Q2"}]]
-0:{"b":"oNx4QWJ8UdGG-UNf7RhGM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ZzdoJqwOYvE5BzD275b06","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
