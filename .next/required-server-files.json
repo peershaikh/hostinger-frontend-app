@@ -4,6 +4,7 @@
     "env": {
       "_sentryRewriteFramesDistDir": ".next",
       "_sentryRewriteFramesAssetPrefixPath": "",
+      "_sentryRelease": "3a14db4a57499d591e569a0bbdfbfe2ef2d80932",
       "_sentryHasPagesRouter": "false"
     },
     "typescript": {
@@ -117,7 +118,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-adsense-a2-2-2-release\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-adsense-c6-2-preflight\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -358,7 +359,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-adsense-a2-2-2-release\\"
+      "root": "D:\\Data Tarine\\trine-adsense-c6-2-preflight\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -384,11 +385,11 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-adsense-a2-2-2-release",
+    "repoRoot": "D:\\Data Tarine\\trine-adsense-c6-2-preflight",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false
   },
-  "appDir": "D:\\Data Tarine\\trine-adsense-a2-2-2-release\\web",
+  "appDir": "D:\\Data Tarine\\trine-adsense-c6-2-preflight\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",

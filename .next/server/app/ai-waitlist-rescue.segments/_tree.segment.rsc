@@ -1,5 +1,5 @@
 :HL["/_next/static/css/62f340be86e3a7d1.css","style"]
-:HL["/_next/static/css/a6319db6d0850b69.css","style"]
+:HL["/_next/static/css/095a58349c9b2d0c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"ai-waitlist-rescue","h":64,"c":"$Q2"}]]
-0:{"b":"S30pdTxTEIvOEpuLRtgvC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"nbgYt-CtBsAMX7nHeQ41Q","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
