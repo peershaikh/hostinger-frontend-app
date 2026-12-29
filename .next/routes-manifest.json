@@ -378,6 +378,12 @@
       "namedRegex": "^/bus(?:/)?$"
     },
     {
+      "page": "/buses",
+      "regex": "^/buses(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/buses(?:/)?$"
+    },
+    {
       "page": "/complaint",
       "regex": "^/complaint(?:/)?$",
       "routeKeys": {},
