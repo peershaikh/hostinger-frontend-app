@@ -2,4 +2,4 @@
 :HL["/_next/static/css/75ab37cf19a10cb3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"forgot-password","h":64,"c":"$Q2"}]]
-0:{"b":"Ebdw2dxXuxVXB39c4TJG_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"r3qLR_eyt90SweK0tEjO8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

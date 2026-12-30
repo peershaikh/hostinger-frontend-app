@@ -7,6 +7,20 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
+User-agent: Mediapartners-Google
+Allow: /
+Disallow: /admin
+Disallow: /profile
+Disallow: /wallet
+Disallow: /trips
+Disallow: /feedback
+Disallow: /complaint
+Disallow: /results
+Disallow: /offline
+Disallow: /pnr/
+Disallow: /onboarding/
+Disallow: /forgot-password
+
 User-agent: *
 Content-Signal: search=yes, ai-train=no
 Allow: /
