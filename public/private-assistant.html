@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Private Trayago Assistant</title>
+  <style>
+    body { margin: 2rem auto; max-width: 36rem; padding: 0 1rem; font: 1rem/1.55 system-ui, sans-serif; color: #eaf0fc; background: #101828; }
+    a { color: #9bc7ff; }
+    label, input { display: block; }
+    input { box-sizing: border-box; width: 100%; margin: .4rem 0 .8rem; padding: .65rem; }
+    button { background: #4076dc; color: white; border: 0; border-radius: .35rem; padding: .6rem 1rem; font: inherit; }
+    button:disabled { opacity: .65; }
+  </style>
+  <script defer src="/private-assistant.js"></script>
+</head>
+<body>
+  <a href="/">Trayago home</a>
+  <main>
+    <h1>Private Trayago Assistant</h1>
+    <p id="status" role="status">Checking access…</p>
+    <form id="assistant" hidden>
+      <label for="question">Travel question</label>
+      <input id="question" type="text" maxlength="160" required placeholder="What is Split Engine?">
+      <button type="submit">Ask</button>
+    </form>
+    <p id="answer" aria-live="polite"></p>
+  </main>
+</body>
+</html>
