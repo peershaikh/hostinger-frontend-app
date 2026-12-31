@@ -1,6 +1,6 @@
 :HL["/_next/static/css/62f340be86e3a7d1.css","style"]
-:HL["/_next/static/css/92de771f7c28ee33.css","style"]
+:HL["/_next/static/css/a46701ee822d0bce.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"ai-train-journey-planner","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"news","h":64,"c":"$Q2"}]]
-0:{"b":"3jEhD3MqnnzzolJ-JYbz9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"EnLRzHCG5O8eeEkefWtyR","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
