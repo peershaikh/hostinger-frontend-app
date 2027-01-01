@@ -4,7 +4,6 @@
     "env": {
       "_sentryRewriteFramesDistDir": ".next",
       "_sentryRewriteFramesAssetPrefixPath": "",
-      "_sentryRelease": "2150a1f08d5a7e63fc27cedf12d1a8819d6bccf8",
       "_sentryHasPagesRouter": "false"
     },
     "typescript": {
@@ -118,7 +117,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-adsense-c6-6-stage1-preflight\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -359,7 +358,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-adsense-c6-6-stage1-preflight\\"
+      "root": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -385,11 +384,11 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-adsense-c6-6-stage1-preflight",
+    "repoRoot": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\web",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false
   },
-  "appDir": "D:\\Data Tarine\\trine-adsense-c6-6-stage1-preflight\\web",
+  "appDir": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",
