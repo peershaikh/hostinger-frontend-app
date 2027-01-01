@@ -1,6 +1,6 @@
 :HL["/_next/static/css/62f340be86e3a7d1.css","style"]
-:HL["/_next/static/css/a46701ee822d0bce.css","style"]
+:HL["/_next/static/css/74f6855fb6abea26.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"gadag-to-hyderabad","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"routes","h":262208,"c":"$Q2"}]]
-0:{"b":"EnLRzHCG5O8eeEkefWtyR","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"qB9JknttIh68N74p4JgN6","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
