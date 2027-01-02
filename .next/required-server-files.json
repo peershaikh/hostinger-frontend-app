@@ -117,7 +117,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-fe-dtc-copy-build\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -358,7 +358,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\"
+      "root": "D:\\Data Tarine\\trine-fe-dtc-copy-build\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -384,11 +384,11 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\web",
+    "repoRoot": "D:\\Data Tarine\\trine-fe-dtc-copy-build\\web",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false
   },
-  "appDir": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\web",
+  "appDir": "D:\\Data Tarine\\trine-fe-dtc-copy-build\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",
