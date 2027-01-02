@@ -6,7 +6,7 @@
 7:"static/chunks/9336-c3dce9b0beec0b05.js"
 8:"static/chunks/8260-94eeac9a20b66f31.js"
 9:"static/chunks/294-84686554a277095c.js"
-a:"static/chunks/app/layout-805e4a53a996bf64.js"
+a:"static/chunks/app/layout-5d71fb80146164fe.js"
 b:"GlobalErrorBoundary"
 c:I[52949,["9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","8260","$8","294","$9","7177","$a"],"$b"]
 d:"LanguageProvider"
@@ -25,7 +25,7 @@ f:I[36085,["9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","8260","$
 1a:I[6944,["9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","8260","$8","294","$9","7177","$a"],"default"]
 23:I[81353,[],"default",1]
 :HL["/_next/static/css/62f340be86e3a7d1.css","style"]
-:HL["/_next/static/css/1f0469c1a5e011a0.css","style"]
+:HL["/_next/static/css/cdfbb65529cc57d0.css","style"]
 2:T5a3,
               (function() {
                 try {
@@ -56,9 +56,9 @@ f:I[36085,["9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","8260","$
                   } } catch (e) {}
               })()
             20:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L21","p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62f340be86e3a7d1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1f0469c1a5e011a0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"id":"pwa-install-capture","dangerouslySetInnerHTML":{"__html":"\n              window.addEventListener('beforeinstallprompt', (e) => {\n                e.preventDefault();\n                window.deferredPrompt = e;\n              });\n            "}}],null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"description\":\"Intelligent Pan-India travel planner with AI-powered split journeys, confirmation predictions, and GPS live train tracking.\",\"applicationCategory\":\"TravelApplication\",\"operatingSystem\":\"All\",\"browserRequirements\":\"Requires HTML5, CSS3, and JavaScript.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"email\":\"support@trayago.in\"},\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"INR\",\"description\":\"Free core tracking features, with premium AI-powered route planning subscriptions available.\",\"category\":\"Free\"}}"}}]]}],["$","body",null,{"suppressHydrationWarning":true,"className":"__variable_1e4310 __variable_3d0cc1 __variable_ed204c __variable_1a8e69 __variable_9381b1 __variable_d9e252 __variable_e50391 __variable_2e653a __variable_1a8212 __variable_7922d1 __variable_8c8247 antialiased bg-app text-main min-h-screen min-h-dvh flex flex-col pt-[env(safe-area-inset-top)]","children":["$","$Lc",null,{"children":["$","$Le",null,{"children":["$","$Lf",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","main",null,{"className":"flex-1 w-full max-w-full min-w-0 overflow-x-hidden pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:pb-0","children":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q20"},"h":{"r":"$L22","p":false,"v":null}},"m":"$undefined","G":["$23",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"rB3cCbj-L1KwA7i6LkzCW"}
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62f340be86e3a7d1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/cdfbb65529cc57d0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"id":"pwa-install-capture","dangerouslySetInnerHTML":{"__html":"\n              window.addEventListener('beforeinstallprompt', (e) => {\n                e.preventDefault();\n                window.deferredPrompt = e;\n              });\n            "}}],null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"description\":\"Intelligent Pan-India travel planner with AI-powered split journeys, confirmation predictions, and GPS live train tracking.\",\"applicationCategory\":\"TravelApplication\",\"operatingSystem\":\"All\",\"browserRequirements\":\"Requires HTML5, CSS3, and JavaScript.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Trayago\",\"url\":\"https://www.trayago.in\",\"email\":\"support@trayago.in\"},\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"INR\",\"description\":\"Free core tracking features, with premium AI-powered route planning subscriptions available.\",\"category\":\"Free\"}}"}}]]}],["$","body",null,{"suppressHydrationWarning":true,"className":"__variable_1e4310 __variable_3d0cc1 __variable_ed204c __variable_1a8e69 __variable_9381b1 __variable_d9e252 __variable_e50391 __variable_2e653a __variable_1a8212 __variable_7922d1 __variable_8c8247 antialiased bg-app text-main min-h-screen min-h-dvh flex flex-col pt-[env(safe-area-inset-top)]","children":["$","$Lc",null,{"children":["$","$Le",null,{"children":["$","$Lf",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","main",null,{"className":"flex-1 w-full max-w-full min-w-0 overflow-x-hidden pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] md:pb-0","children":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q20"},"h":{"r":"$L22","p":false,"v":null}},"m":"$undefined","G":["$23",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"NPw_KvbG4mt_sRUov98ed"}
 24:I[52707,[],""]
-25:"static/chunks/app/error-63d750026d0d71bd.js"
+25:"static/chunks/app/error-8826b6154f21350e.js"
 26:I[85163,["9849","$3","8039","$25"],"default"]
 27:I[58079,[],""]
 28:I[21056,["9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","8260","$8","294","$9","7177","$a"],"default"]
@@ -83,16 +83,16 @@ f:I[36085,["9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","8260","$
 3b:"static/chunks/2838-a844ca29eada5e46.js"
 3c:"static/chunks/1525-6c52837ed0d099fa.js"
 3d:"static/chunks/1994-8ccc111eddf5b883.js"
-3e:"static/chunks/4563-6732ed30e4dbf082.js"
-3f:"static/chunks/2071-09e58ca2bcc79da2.js"
+3e:"static/chunks/1584-34e8ef6e12f3e51e.js"
+3f:"static/chunks/4835-4004c51f54930547.js"
 40:"static/chunks/6818-a76d84d86ac95fc7.js"
 41:"static/chunks/7487-3ba82f069c9a9950.js"
 42:"static/chunks/3227-fa02aa65ffab8c9e.js"
 43:"static/chunks/9141-f3a4b61676a8c311.js"
-44:"static/chunks/8800-4263dc5af92a31aa.js"
+44:"static/chunks/6085-7c3931699f07eadf.js"
 45:"static/chunks/7001-d05838b0f2399ce7.js"
-46:"static/chunks/app/page-b80ead4480c0b17d.js"
-47:I[94691,["865","$39","9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","6283","$3a","2838","$3b","1525","$3c","1994","$3d","4563","$3e","2071","$3f","294","$9","6818","$40","7487","$41","3227","$42","9141","$43","8800","$44","7001","$45","8974","$46"],"default"]
+46:"static/chunks/app/page-a5786480c896ecd3.js"
+47:I[4351,["865","$39","9849","$3","7634","$4","7279","$5","6379","$6","9336","$7","6283","$3a","2838","$3b","1525","$3c","1994","$3d","1584","$3e","4835","$3f","294","$9","6818","$40","7487","$41","3227","$42","9141","$43","6085","$44","7001","$45","8974","$46"],"default"]
 48:I[93706,[],"OutletBoundary"]
 2a:["$","$L29",null,{"href":"/ai-waitlist-rescue","className":"group w-full flex flex-col gap-0.5 bg-input/50 hover:bg-input border border-subtle hover:border-strong/40 rounded-2xl px-4 py-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary","children":[["$","span",null,{"className":"text-sm font-bold text-main group-hover:text-primary transition-colors","children":"AI Waitlist Rescue"}],["$","span",null,{"className":"text-xs text-muted","children":"Alternatives when your ticket is waitlisted"}]]}]
 2b:["$","li","/news",{"children":["$","$L29",null,{"href":"/news","className":"group w-full flex flex-col gap-0.5 bg-input/50 hover:bg-input border border-subtle hover:border-strong/40 rounded-2xl px-4 py-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary","children":[["$","span",null,{"className":"text-sm font-bold text-main group-hover:text-primary transition-colors","children":"News & Guides"}],["$","span",null,{"className":"text-xs text-muted","children":"Railway updates and travel guides"}]]}]}]
