@@ -117,7 +117,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\",
+    "outputFileTracingRoot": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -358,7 +358,7 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\"
+      "root": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\"
     },
     "serverExternalPackages": [
       "amqplib",
@@ -384,11 +384,11 @@
       "redis",
       "tedious"
     ],
-    "repoRoot": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\web",
+    "repoRoot": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\web",
     "distDirRoot": ".next",
     "supportsImmutableAssets": false
   },
-  "appDir": "D:\\Data Tarine\\trine-bus-booking-fe-v2-1-release\\web",
+  "appDir": "D:\\Data Tarine\\trine-fe-se04b-opt2-build\\web",
   "relativeAppDir": "web",
   "files": [
     ".next\\package.json",

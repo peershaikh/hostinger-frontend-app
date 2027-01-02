@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"bengaluru-to-delhi","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"routes","h":262208,"c":"$Q2"}]]
-0:{"b":"Fea2bVnZFb-9T47Q9H46z","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"6TdlnBp5w43cUwWXYVn7q","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
